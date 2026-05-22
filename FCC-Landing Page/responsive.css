@@ -1,0 +1,89 @@
+/* Responsive */
+@media (min-width: 300px) and (max-width: 650px) {
+    * {
+      font-size: 1rem;
+    }
+  
+    body {
+      height: 100vh;
+      width: 100vw;
+      /* overflow: hidden;
+      overflow: hidden; */
+    }
+    nav {
+        margin: 0 1.5rem 0 1.5rem;
+      }
+     
+      nav ul {
+        display: none;
+      }
+      .mobile-nav {
+        display: block;
+        margin-right: 1rem;
+      }
+    
+      main {
+        display: grid;
+        grid-template-columns: 100%;
+        margin: 0 auto;
+      }
+      #text-side{
+        width: 50%;
+        padding: 2rem 0rem 0rem 1rem;
+      }
+       /* Clients logos */
+  .clients-logos {
+    /* margin-top: 2rem;
+    margin-left: 0.5rem;
+    width: 10rem; */
+  }
+  .clients-logos img{
+    width: 10rem;
+    
+    margin-left: 1rem;
+}
+  .desktop-logos {
+    display: none;
+  }
+  
+  .mobile-logos {
+    display: block;
+  }
+   
+  
+
+  /* Images */
+  .desktop-img {
+    display: none;
+  }
+  .mobile-img {
+    display: block;
+    margin-top: 3rem;
+    width: 70%;
+    height: 50vh;
+  }
+
+  .cta-btns,
+  .menu-items {
+    display: none;
+  }
+
+  main h1 {
+    font-size: 3rem;
+  }
+  
+
+/* footer */
+.footer{
+   
+    position: relative;
+    top: 50rem;
+    padding-bottom: 2rem;
+   
+  }
+  .attribution {
+    width: 85%;
+    margin: 8rem auto 0rem auto
+  
+  }
+}

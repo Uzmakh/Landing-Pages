@@ -1,0 +1,122 @@
+@media(max-width: 768px){
+    /* html{
+        font-size: 70%;
+    } */
+    .navbar ul{
+        display: none;
+    }
+    .menu-bar i{
+        font-size: 34px;
+    }
+    .menu-bar{
+        display: block;
+    }
+  
+}
+/* @media(min-width: 768px){
+  
+    .menu-bar{
+        display: none;
+    }
+  } */
+
+
+
+
+  /* =============
+     Hero-section
+     ============= */
+
+     @media(max-width: 992px){
+        .hero .image img{
+            border-radius: 3rem;
+            margin-top: 2em;
+            height: 60vh;
+            margin-bottom: 2em;
+        }
+        .hero .content p{
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        .hero button{
+            margin-top: 1rem;
+        }
+     }
+     @media (max-width: 676px){
+       
+.hero{
+   
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+ padding: 2rem;
+   
+}
+.hero .content p{
+margin-left: 1rem;
+   padding: 2rem;
+   width: 80vw;
+}
+.hero button{
+    margin-top: 0;
+    margin-left: 2rem;
+}
+.hero .image img{
+    border-radius: 3rem;
+    width: 75vw;
+    height: 60vh;
+  
+}
+     }
+
+  /* Footer */
+  @media (max-width: 1050px){
+    .newsletter button[type=submit]{
+        margin-top: 1rem;
+    }
+    .newsletter input[type=email]{
+        margin-top: 1rem;
+    }
+  }
+  @media (max-width: 768px){
+    .footer .navbar ul{
+        display: block;
+       }
+     
+     }
+     @media (min-width: 567px){
+       .footer{
+        height: auto;
+        overflow: hidden;
+       }
+         
+         }
+  @media (max-width: 576px){
+    .footer{
+        overflow: hidden;
+        height: auto;
+        display: flex;
+      flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+     
+      }
+      .footer .about-us{
+        width: 30rem;
+      }
+      .footer .quick-links{
+        width: 30rem;
+     
+         }
+      .footer .quick-links h4{
+     
+       margin-left: -3rem;
+         }
+      .footer .newsletter{
+        width: 30rem;
+      }
+      }
+      
+       

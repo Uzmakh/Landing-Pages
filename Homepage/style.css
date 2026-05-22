@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  background-color: grey;
+  background-image: url(images/sackcloth.jpg);
+  /* opacity: 0.5; */
+  background-blend-mode: soft-light;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.heading {
+  /* border: 1px solid red; */
+  width: 100%;
+  height: 300px;
+  margin: auto;
+  position: absolute;
+  top: 40px;
+  left: 10px;
+  right: 10px;
+  bottom: 0;  
+}
+.title1 {
+  display: block;
+  text-align: center;
+  text-transform: uppercase;
+  color: white;
+  font-size: 40pt;
+  font-family: big john;
+}
+.title2 {
+  display: block;
+  text-align: center;
+  color: white;
+  font-size: 14pt;
+  font-family: sans-serif;
+  margin-top: 15px;
+  text-transform: capitalize;
+}
+.register {
+  display: block;
+  width: 180px;
+  height: 50px;
+  border: 3px solid white;
+  margin: 50px auto;
+  background: rgba(255, 255, 255, 0.1);
+
+  font-family: sans-serif;
+  text-transform: uppercase;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 1000ms, color 1000ms;
+}
+.register:hover {
+  background-color: rgba(255, 255, 255, 1);
+  color: rgb(71, 65, 65);
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 1000ms, color 1000ms;
+}
+.register-link {
+  display: block;
+  text-decoration: none;
+  padding: 15px;
+  color: white;
+  transition: color 1000ms;
+}
+.register-link:hover {
+  color: rgb(71, 65, 65);
+}
+@media only screen and (max-width: 768px) {
+  .title2 {
+    font-size: 12pt;
+  }
+  .title1 {
+    font-size: 45pt;
+  }
+  .register {
+    background: rgba(121, 111, 111, 1);
+  }
+}
+
+/* Modal Styling */
+/* #modal {
+} */
+.modal-container {
+  /* border: 2px solid red; */
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 500ms ease;
+}
+.modal-container:target {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal-container > div {
+  transform: translate(0px, -50px);
+  transition: all 500ms ease;
+}
+
+.modal-container:target > div {
+  transform: translate(0px, 0px);
+}
+
+.modal {
+  /* border: 2px solid blue; */
+  width: 400px;
+  height: 470px;
+  margin: auto;
+  position: absolute;
+  top: 200px;
+  right: 0px;
+  bottom: 200px;
+  left: 0px;
+  background: black;
+  border: 2px solid rgb(201, 181, 181);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 15px 15px 50px  black;
+}
+.modal-heading {
+  /* border: 2px solid rgb(44, 224, 20); */
+  width: 100%;
+  display: block;
+  height: 60px;
+  margin-bottom: 30px;
+  color: yellow;
+  padding: 10px;
+  text-transform: capitalize;
+  text-align: center;
+  font-size: 20pt;
+  font-family: Georgia, serif;
+  border-bottom: 2px solid #fefefe;
+}
+input {
+  margin-bottom: 15px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  height: 50px;
+  border: none;
+  font-family: Georgia;
+  font-size: 14pt;
+  text-align: center;
+}
+.btn-register {
+  background: rgb(247, 10, 10);
+  color: rgb(241, 227, 227);
+  text-transform: uppercase;
+  font-size: 15pt;
+  margin-top: 10px;
+}
+.btn-register:hover {
+  background: rgb(214, 40, 40);
+}
+.close {
+  color: white;
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  text-decoration: none;
+  background: black;
+  border: 2px solid #333;
+  border-radius: 50%;
+  padding: 10px 12px;
+  font-family: Lato;
+  font-weight: bold;
+  transition: background 500ms;
+}
+.close:hover {
+  background-color: #333;
+  cursor: pointer;
+}
+.signin {
+  color: white;
+  display: inline-block;
+  margin-top: 15px;
+  /* text-align: left; */
+  float: left;
+  text-decoration: none;
+  font-size: 13pt;
+}
+.forgot-password {
+  color: white;
+  display: inline-block;
+  margin-top: 15px;
+  /* text-align: right; */
+  float: right;
+  text-decoration: none;
+  font-size: 13pt;
+}
+.signin:hover,
+.forgot-password:hover {
+  text-decoration: underline;
+}

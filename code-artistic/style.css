@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    /* border: 2px solid red; */
+    width: 100%;
+
+    height: 100vh;
+    background-image: url(mountaineous-background.jpg);
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    filter: brightness(1.3) invert(0);
+}
+
+nav {
+    /* border: 2px solid green; */
+    width: 100%;
+    height: 10vh;
+    /* background: white; */
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2em;
+    letter-spacing: 2px;
+}
+
+.menu {
+    /* border: 1px solid blue; */
+}
+
+.menu a {
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 20px;
+}
+
+.register a {
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 20px;
+    /* border-radius: 8px; */
+    background: indianred;
+}
+
+.register a:hover {
+    border: 2px solid indianred;
+    background: transparent;
+}
+
+.h-text {
+    /* border: 1px solid green; */
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    max-width: 650px;
+    width: fit-content;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+}
+
+.h-text span {
+    letter-spacing: 5px;
+    font-size: 15px;
+    font-weight: 1000;
+}
+
+.h-text h1 {
+    font-size: 3.5em;
+}
+
+.h-text .btn {
+    margin-top: 20px;
+}
+
+.h-text a {
+    text-decoration: none;
+    background: indianred;
+    padding: 10px 20px;
+    color: #fff;
+    letter-spacing: 5px;
+
+}
+
+.h-text a:hover {
+    border: 2px solid indianred;
+    background: transparent;
+}

@@ -1,0 +1,156 @@
+/* {
+     box-sizing: border-box;
+    margin: 0;
+    padding: 0; 
+ 
+} */
+body{
+    overflow-x: hidden;
+    font-family: Epilogue, Poppins;
+    font-size: 1.3rem;
+}
+/* nav */
+nav, .menu-items,
+.cta-btns{
+display: flex;
+align-items: center;
+}
+nav{
+    /* border: 2px solid red; */
+    justify-content: space-between;
+    margin: 0 1.5rem 1.5rem 1.5rem;
+}
+.logo{
+font-size: 1.3rem;
+/* font-size: 3rem; */
+}
+.mobile-nav {
+  display: none;
+}
+.logos-section {
+  display: flex;
+}
+.menu-items{
+    /* border: 2px solid red; */
+    margin-right: 20rem;
+}
+
+nav ul li{
+    list-style: none;
+    margin-right: 1rem;
+    color: hsl(0, 11%, 51%);
+    font-size: 1rem;
+    font-weight: 500;
+}
+.cta-btns li:nth-last-child(1) {
+    border: 1px solid gray;
+    padding: 0.2rem 0.7rem;
+    border-radius: 0.3rem;
+  }
+
+
+  /* Main-Section */
+  /* text-side */
+  #text-side {
+    /* border: 1px solid red; */
+    margin-top: 3rem;
+    /* padding-left: 3rem;
+    padding-top:7rem;
+    padding-right: 2rem; */
+    padding: 7rem 2rem 0rem 3rem;
+  
+  }
+  main h1{
+font-size: 3rem;
+  }
+  main p {
+    margin-top: 3rem;
+    font-size: 1.2rem;
+    width: 30rem;
+    color: hsl(0, 0%, 41%);
+    line-height: 2rem;
+  }
+  
+  main button {
+    background-color: #141414;
+    color: #fff;
+    border: none;
+    font-size: 0.7rem;
+    padding: 0.6rem 1rem;
+    border-radius: 0.4rem;
+    margin-top: 1rem;
+  }
+  /* client-logos */
+.clients-logos{
+    /* border: 1px solid blue; */
+    display: flex;
+    margin-top: 1rem;
+   
+    margin-left: -3rem;
+    width: 10rem;
+}
+.clients-logos img{
+    width: 10rem;
+    
+    margin-right: -3rem;
+}
+
+.clients-logos img:nth-child(2) {
+    width: 7rem;
+  }
+
+ /* Images */
+
+  /* Hero Image */
+  #img-side img {
+    /* border: 1px solid red; */
+    width: 30rem;
+    height: 100vh;
+    /* margin-top: 5rem; */
+    /* margin-right: 5rem; */
+  }
+
+  .desktop-img {
+    display: block;
+  }
+  .mobile-img {
+    display: none;
+  }
+/* Grid properties */
+
+main{
+  /* border: 1px solid green; */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) ;
+    height: 70vh;
+    align-items: center;
+    justify-content: center;
+    /* gap: 3rem; */
+    margin-top: 5rem;
+    margin-left: 6rem;
+}
+/* footer */
+.footer{
+  /* background: #847878; */
+  /* height: 20vh; */
+  position: relative;
+  top: 20rem;
+  padding-bottom: 2rem;
+ 
+}
+.attribution {
+  font-size: 1rem;
+  text-align: center;
+  /* margin-top: 5.5rem; */
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  font-size: 0.7rem;
+}
+
+
+
+
+
+

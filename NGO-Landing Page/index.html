@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- custom css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" />
+    <!-- css animation -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- JQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+    <title>NGO Landing Page</title>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <img src="NGO/logo.png" alt="logo" />
+      </div>
+      <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">Order</a>
+        <a href="#">Testimonials</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <!-- hamburger -->
+        <!-- menu icon start -->
+    <!-- <input type="checkbox" name="" id="check">
+    <label for="check" class="menu">
+        <div class="bar"></div> 
+        <div class="bar"></div> 
+        <div class="bar"></div> 
+    </label> -->
+    <!-- /menu icon end -->
+  <!-- /hamburger -->
+
+
+      <div class="icon">
+        <i class="fa fa-facebook" aria-hidden="true"></i>
+        <i class="fa fa-twitter" aria-hidden="true"></i>
+        <i class="fa fa-instagram" aria-hidden="true"></i>
+      </div>
+    </nav>
+
+    <!-- first-column -->
+    <div class="text animate__animated animate__zoomIn animate_delay-1s">
+      <h1>Education</h1>
+      <p>
+        is the most powerful tool <br />
+        we can provide to change the world.
+      </p>
+    </div>
+
+    <div class="description">
+      <p>
+        Education is the most powerful tool we can provide to change the world.
+        Education empowers, awakens the mind, develops critical thinking and
+        social & emotional skills, enhances literacy skills, reduces poverty,
+        and helps prevent disease.
+      </p>
+      <button>Donate Now</button>
+    </div>
+    <!-- /first-column -->
+
+    <!-- second-column -->
+    <div class="purpose">
+      <h1>Our Purpose</h1>
+      <h2>INSPIRING LIVES THROUGH EDUCATIONAL COACHING & THE CREATIVE ARTS</h2>
+      <p>
+        Minds Beyond Measures (MBM) mission is to partner with schools and
+        organizations around the world, to promote access to educational equity,
+        and to inspire and empower teachers and young people, through Creative
+        Arts and Cultural Competency Programs, Transformational Coaching and
+        Professional Development, all while cultivating great Minds Beyond
+        Measure.
+      </p>
+    </div>
+    <!-- /second-column -->
+
+    <!-- third-column -->
+    <div class="third-column">
+      <img
+        src="NGO/1.jpg"
+        data-tilt
+        class="img1 animate__animated animate__zoomIn animate_delay-1s"
+        alt="" />
+      <img
+        src="NGO/2.jpg"
+        data-tilt
+        class="img2 animate__animated animate__zoomIn animate_delay-1s"
+        alt="" />
+      <img
+        src="NGO/3.jpg"
+        data-tilt
+        class="img3 animate__animated animate__zoomIn animate_delay-1s"
+        alt="" />
+    </div>
+    <!-- /third-column -->
+
+    <!-- Background Divs -->
+    <div class="first animate__animated animate__slideInDown"></div>
+    <div class="second animate__animated animate__zoomIn"></div>
+    <div class="third animate__animated animate__slideInUp"></div>
+    <!-- / Background Divs  -->
+
+    <!-- footer -->
+    <footer>
+      <p>
+        &copy; <span id="date">2023</span>
+        <span class="title">Landing Page </span> built by
+        <a href="#">YouZees Web Developers</a>
+      </p>
+    </footer>
+    <!-- End of footer -->
+
+    <script>
+      //  To have the current year in the footer
+      const date = getElement('#date')
+      const currentYear = new Date().getFullYear()
+      date.textContent = currentYear
+    </script>
+
+    <!-- JQuery -->
+    <script src="tilt.jquery.min.js"></script>
+  </body>
+</html>
